@@ -64,15 +64,6 @@ Performance-driven SEO leader with **16+ years** of agency and enterprise experi
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=the-chuckkim&show_icons=true&theme=dark&hide_border=true" alt="Chuck's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-chuckkim&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="165" />
-</p>
-
----
-
 <p align="center">
   <i>Making organic search a measurable growth engine.</i> 🐾
 </p>
